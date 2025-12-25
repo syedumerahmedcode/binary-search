@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 public class App {
     public static void main(String[] args) throws Exception {
         /**
@@ -26,5 +28,11 @@ public class App {
          * 
          */
         System.out.println("Hello, World!");
+        int nums[] = { -1, 0, 3, 5, 9, 12, 15, 19 };
+        int target = 12;
+        Solution solution = new Solution();
+        int result = solution.search(nums, target);
+        System.out.println("The given input array is: " + Arrays.toString(nums) + " and the target number: " + target
+                + " is found at index: " + result);
     }
 }
